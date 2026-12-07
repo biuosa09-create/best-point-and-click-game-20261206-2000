@@ -1,0 +1,35 @@
+/* The Clockmaker's Cottage: the page around the canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #17101f;
+  color: #f4e6c8;
+  font-family: Georgia, 'Times New Roman', serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #6b4423;
+  border-radius: 6px;
+  background: #241a2e;
+}
+
+.help {
+  margin: 8px 2px 0;
+  font-size: 14px;
+  font-style: italic;
+  color: rgba(244, 230, 200, 0.65);
+  text-align: center;
+}
